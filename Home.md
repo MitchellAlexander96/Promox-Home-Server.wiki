@@ -1,5 +1,5 @@
 ### Proxmox Setup for passthrough
-**Steps Run on the host: **
+## Steps Run on the host:
 
 Update Grub File
 `nano /etc/default/grub`
