@@ -4,7 +4,7 @@
 Update Grub File
 `nano /etc/default/grub`
 
-#Change Line in grub
+Change Line in grub
 Changed `GRUB_CMDLINE_LINUX_DEFAULT="quiet"` to `GRUB_CMDLINE_LINUX_DEFAULT="quiet intel_iommu=on"`
 
 #Update the grub file
