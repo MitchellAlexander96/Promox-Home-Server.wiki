@@ -1,11 +1,11 @@
-**Proxmox Setup for passthrough**
+### Proxmox Setup for passthrough
 **Steps Run on the host: **
 
-#Update Grub File
+Update Grub File
 `nano /etc/default/grub`
 
 #Change Line in grub
-Changed `GRUB_CMDLINE_LINUX_DEFAULT="quiet"` to `GRUB_CMDLINE_LINUX_DEFAULT="quiet intel_iommu=on"`
+Changed GRUB_CMDLINE_LINUX_DEFAULT="quiet" to GRUB_CMDLINE_LINUX_DEFAULT="quiet intel_iommu=on"
 
 #Update the grub file
 update-grub
@@ -63,4 +63,6 @@ sudo ubuntu-drivers install
 
 #Check that driver is installed
 nvidia-smi
+
+
 
