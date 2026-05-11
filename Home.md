@@ -7,8 +7,8 @@ Update Grub File
 Change Line in grub
 Changed `GRUB_CMDLINE_LINUX_DEFAULT="quiet"` to `GRUB_CMDLINE_LINUX_DEFAULT="quiet intel_iommu=on"`
 
-#Update the grub file
-update-grub
+Update the grub file
+`update-grub`
 
 nano /etc/modules
 
